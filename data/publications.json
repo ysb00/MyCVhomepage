@@ -298,6 +298,17 @@
     "id": "2026-jour-01",
     "year": 2026,
     "type": "journal",
+    "authors_en": "이완태, 변윤선, Uzair Ali, 이승현, 신순우, 김현철*, 김인영*, 이택민*",
+    "title_en": "코팅 공정 AI 모델을 위한 데이터 전처리 알고리즘 개발",
+    "venue_en": "한국정밀공학회지, 43(5), 405-412",
+    "jcr": "",
+    "link": "",
+    "highlight": false
+  },
+  {
+    "id": "2026-jour-02",
+    "year": 2026,
+    "type": "journal",
     "authors_en": "Wan Tae Lee, Yunseon Byun, Uzair Ali, Seung-Hyun Lee, Soonwoo Shin, Hyun Chul Kim*, Inyoung Kim*, Taik-Min Lee*",
     "title_en": "AI modeling of roll-to-roll coating system for manufacturing secondary battery electrodes",
     "venue_en": "Manufacturing Letters, 49, 42-50",
@@ -479,9 +490,9 @@
     "id": "2026-conf-01",
     "year": 2026,
     "type": "conference",
-    "authors_en": "변윤선",
-    "title_en": "상이한 장비 조건에 적용 가능한 롤투롤 장비의 장력 안정화 구간 식별 알고리즘",
-    "venue_en": "2026 대한산업공학회 추계학술대회 논문집",
+    "authors_en": "Yunseon Byun*, Taik-Min Lee, Inyoung Kim",
+    "title_en": "Condition-aware steady-state identification via representation learning for reliable roll-to-roll process monitoring",
+    "venue_en": "2026 INFORMS Annual Meeting, San Francisco, USA",
     "link": "",
     "highlight": false
   },
@@ -489,9 +500,9 @@
     "id": "2026-conf-02",
     "year": 2026,
     "type": "conference",
-    "authors_en": "Yunseon Byun*, Taik-Min Lee, Inyoung Kim",
-    "title_en": "Condition-aware steady-state identification via representation learning for reliable roll-to-roll process monitoring",
-    "venue_en": "2026 INFORMS Annual Meeting, San Francisco, USA",
+    "authors_en": "변윤선",
+    "title_en": "상이한 장비 조건에 적용 가능한 롤투롤 장비의 장력 안정화 구간 식별 알고리즘",
+    "venue_en": "2026 대한산업공학회 추계학술대회 논문집",
     "link": "",
     "highlight": false
   },
@@ -522,17 +533,6 @@
     "authors_en": "Qasim Shahzad, 변윤선, 이택민*, 김인영*",
     "title_en": "전이 학습 기반 롤투롤 PI 제어기 튜닝",
     "venue_en": "2026 한국생산제조학회 학술발표대회 논문집, 361-361",
-    "link": "",
-    "highlight": false
-  },
-  {
-    "id": "2026-jour-02",
-    "year": 2026,
-    "type": "journal",
-    "authors_en": "이완태, 변윤선, Uzair Ali, 이승현, 신순우, 김현철*, 김인영*, 이택민*",
-    "title_en": "코팅 공정 AI 모델을 위한 데이터 전처리 알고리즘 개발",
-    "venue_en": "한국정밀공학회지, 43(5), 405-412",
-    "jcr": "",
     "link": "",
     "highlight": false
   }
