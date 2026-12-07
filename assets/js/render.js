@@ -14,6 +14,10 @@
 (function () {
   var statusBox = document.getElementById('data-status');
 
+  /* 미출판 항목 정렬에서 본인의 저자 순위를 찾을 때 쓴다.
+     저자 목록에 적히는 영문 표기와 똑같이 적어야 한다. */
+  var SELF_NAME = 'Yunseon Byun';
+
   function showError(message) {
     if (!statusBox) return;
     statusBox.className = 'data-error';
@@ -184,6 +188,30 @@
     });
   }
 
+  /* 미출판 항목의 진행 단계. venue_en 의 상태 표기로 판단한다.
+     상태를 적지 않은 항목은 맨 뒤로 보낸다. */
+  function workingStage(item) {
+    var venue = String(item.venue_en || '').toLowerCase();
+    if (venue.indexOf('accepted') >= 0) return 0;
+    if (venue.indexOf('under review') >= 0) return 1;
+    if (venue.indexOf('in preparation') >= 0) return 2;
+    return 3;
+  }
+
+  /* 저자 목록에서 본인의 순위. 작을수록 앞에 온다.
+     제1저자이거나 교신저자(*)면 0, 그 밖에는 공저자 순서(2저자면 1, 3저자면 2 …).
+     이름을 찾지 못하면 맨 뒤로 보낸다. */
+  function authorRank(item) {
+    var names = String(item.authors_en || '').split(',');
+    for (var n = 0; n < names.length; n++) {
+      if (names[n].indexOf(SELF_NAME) < 0) continue;
+      if (n === 0) return 0;
+      if (names[n].indexOf('*') >= 0) return 0;
+      return n;
+    }
+    return 99;
+  }
+
   function pick(all, type) {
     var out = [];
     for (var i = 0; i < all.length; i++) {
@@ -210,12 +238,20 @@
         return String(b.date || '').localeCompare(String(a.date || ''));
       });
 
-      // 미출판 항목은 연도가 없으므로 배열 역순으로만 정렬한다 (뒤에 붙인 것이 위로).
+      /* 미출판 항목은 연도가 없으므로 다음 순서로 정렬한다.
+         ① 진행 단계: accepted → under review → in preparation
+         ② 같은 단계 안에서는 본인의 저자 순위: 제1저자·교신저자가 먼저,
+            그 다음은 공저자 순서
+         ③ 그래도 같으면 배열 역순 (뒤에 붙인 것이 위로) */
       var workingRows = [];
       for (var w = 0; w < pubs.length; w++) {
         if (pubs[w].type === 'working') workingRows.push(pubs[w]);
       }
-      workingRows.sort(function (a, b) { return b.__index - a.__index; });
+      workingRows.sort(function (a, b) {
+        if (workingStage(a) !== workingStage(b)) return workingStage(a) - workingStage(b);
+        if (authorRank(a) !== authorRank(b)) return authorRank(a) - authorRank(b);
+        return b.__index - a.__index;
+      });
 
       var count = 0;
       count += renderSection('journal',    pick(pubs, 'journal'),    publicationNode, true);
