@@ -434,5 +434,45 @@
     "venue_en": "Journal of Manufacturing Systems (under review)",
     "link": "",
     "highlight": false
+  },
+  {
+    "id": "working-thermal-field",
+    "year": "",
+    "type": "working",
+    "authors_en": "Yunseon Byun*, Taik-Min Lee, Inyoung Kim",
+    "title_en": "Machine learning-based thermal field estimation for drying process monitoring in roll-to-roll slot-die coating",
+    "venue_en": "In preparation",
+    "link": "",
+    "highlight": false
+  },
+  {
+    "id": "working-steady-state-id",
+    "year": "",
+    "type": "working",
+    "authors_en": "Yunseon Byun*, Youngmin Kim, Inyoung Kim, Taik-Min Lee",
+    "title_en": "Speed-adaptive steady-state identification of roll-to-roll web tension via rotation-order-aware contrastive learning",
+    "venue_en": "In preparation",
+    "link": "",
+    "highlight": false
+  },
+  {
+    "id": "working-mass-loading",
+    "year": "",
+    "type": "working",
+    "authors_en": "Yunseon Byun, Muhammad Irfan, Wan Tae Lee, Uzair Ali, Seung-Hyun Lee, Soonwoo Shin, Hyun Chul Kim*, Inyoung Kim*, Taik-Min Lee*",
+    "title_en": "Domain-aware data-to-model pipeline for mass loading prediction in roll-to-roll slot-die coating process",
+    "venue_en": "Computers in Industry (under review)",
+    "link": "",
+    "highlight": false
+  },
+  {
+    "id": "working-tool-wear",
+    "year": "",
+    "type": "working",
+    "authors_en": "Liupeng, Jae Uk Choi, Yunseon Byun*, Seung Hwan Park*",
+    "title_en": "Spindle load-based tool wear monitoring in CNC mass production: A global and local feature engineering approach",
+    "venue_en": "Results in Engineering (under review)",
+    "link": "",
+    "highlight": false
   }
 ]
