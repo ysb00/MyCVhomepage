@@ -280,7 +280,7 @@
     "type": "working",
     "authors_en": "Kwan-Yong Park‡, Soyoung Park‡, Yunseon Byun, Jun-Geol Baek*",
     "title_en": "BW-TabPFGen: Bin-wise TabPFGen-based augmentation of imbalanced semiconductor yield data with gradient-based defect factor analysis",
-    "venue_en": "IEEE Access (in preparation)",
+    "venue_en": "Engineering Applications of Artificial Intelligence (under review)",
     "link": "",
     "highlight": false
   },
@@ -382,6 +382,56 @@
     "authors_en": "김준협, 송성훈, 이승민, 안민기, 허효범, 변윤선, 박승환*",
     "title_en": "반도체 CMP 공정에서의 신뢰성 있는 MRR 예측 모델링 기법",
     "venue_en": "2025 한국신뢰성학회 학술대회논문집, 80-80",
+    "link": "",
+    "highlight": false
+  },
+  {
+    "id": "working-bayesian-nas",
+    "year": "",
+    "type": "working",
+    "authors_en": "Uzair Ali, Muhammad Irfan, Qasim Shahzad, Yunseon Byun, Inyoung Kim*, Taik-Min Lee*",
+    "title_en": "Hybrid Bayesian optimization for deep neural network architecture search in roll-to-roll system modeling",
+    "venue_en": "Journal of Intelligent Manufacturing (under review)",
+    "link": "",
+    "highlight": false
+  },
+  {
+    "id": "working-tension-anomaly",
+    "year": "",
+    "type": "working",
+    "authors_en": "Qasim Shahzad, Uzair Ali, Muhammad Irfan, Yunseon Byun, Taik-Min Lee*, Inyoung Kim*",
+    "title_en": "Real-time web tension anomaly detection in roll-to-roll manufacturing systems using hybrid sequential modeling and digital twin integration",
+    "venue_en": "Journal of Manufacturing Systems (under review)",
+    "link": "",
+    "highlight": false
+  },
+  {
+    "id": "working-physics-guided-tension",
+    "year": "",
+    "type": "working",
+    "authors_en": "Jaeyoung Kim*, Yunseon Byun, Kyung-Rok Kim, Hyunchang Kim, Dongwoo Kang",
+    "title_en": "Physics-guided deep learning for web tension prediction in roll-to-roll continuous manufacturing systems",
+    "venue_en": "Advances in Engineering Software (under review)",
+    "link": "",
+    "highlight": false
+  },
+  {
+    "id": "working-multi-agent-llm",
+    "year": "",
+    "type": "working",
+    "authors_en": "Muhammad Irfan, Uzair Ali, Qasim Shahzad, Yunseon Byun, Youngmin Kim, Seung-Hyun Lee, Inyoung Kim*, Taik-Min Lee*",
+    "title_en": "A multi-agent large language model architecture for planning, executing and analyzing experiments on roll-to-roll manufacturing lines",
+    "venue_en": "Journal of Intelligent Manufacturing (under review)",
+    "link": "",
+    "highlight": false
+  },
+  {
+    "id": "working-llm-weight-editing",
+    "year": "",
+    "type": "working",
+    "authors_en": "Uzair Ali, Muhammad Irfan, Qasim Shahzad, Yunseon Byun, Taik-Min Lee*, Inyoung Kim*",
+    "title_en": "Investigating LLM-guided weight editing for cross-machine adaptation of neural surrogate models in roll-to-roll manufacturing",
+    "venue_en": "Journal of Manufacturing Systems (under review)",
     "link": "",
     "highlight": false
   }
