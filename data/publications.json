@@ -524,5 +524,16 @@
     "venue_en": "2026 한국생산제조학회 학술발표대회 논문집, 361-361",
     "link": "",
     "highlight": false
+  },
+  {
+    "id": "2026-jour-02",
+    "year": 2026,
+    "type": "journal",
+    "authors_en": "이완태, 변윤선, Uzair Ali, 이승현, 신순우, 김현철*, 김인영*, 이택민*",
+    "title_en": "코팅 공정 AI 모델을 위한 데이터 전처리 알고리즘 개발",
+    "venue_en": "한국정밀공학회지, 43(5), 405-412",
+    "jcr": "",
+    "link": "",
+    "highlight": false
   }
 ]
