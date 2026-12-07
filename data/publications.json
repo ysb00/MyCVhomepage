@@ -176,6 +176,7 @@
     "authors_en": "Yunseon Byun, Jun-Geol Baek*",
     "title_en": "Pattern classification for small-sized defects using multi-head CNN in semiconductor manufacturing",
     "venue_en": "International Journal of Precision Engineering and Manufacturing, 22, 1681-1691",
+    "jcr": "",
     "link": "",
     "highlight": false
   },
@@ -186,6 +187,7 @@
     "authors_en": "Yunseon Byun, Daeju Maeng, Jun-Geol Baek*",
     "title_en": "Unsupervised fault detection using frequency-wise angular filtering in contaminated vibration signals",
     "venue_en": "International Journal of Production Research, 63(10), 3733-3759",
+    "jcr": "",
     "link": "",
     "highlight": false
   },
@@ -196,6 +198,7 @@
     "authors_en": "Junyong Lee, Yunseon Byun, Byoungmo Koo, Jun-Geol Baek*",
     "title_en": "Memory augmented coherent probabilistic forecasts for hierarchically related time series",
     "venue_en": "Neurocomputing, 653, 131075",
+    "jcr": "",
     "link": "",
     "highlight": false
   },
@@ -206,6 +209,7 @@
     "authors_en": "Gon Kim, Kyuchang Chang, Yunseon Byun, Jun-Geol Baek*",
     "title_en": "Autonomous PID tuning: Two-phase reinforcement learning through adversarial imitation learning under imperfect demonstrations",
     "venue_en": "IEEE Transactions on Automation Science and Engineering",
+    "jcr": "",
     "link": "",
     "highlight": false
   },
@@ -216,6 +220,7 @@
     "authors_en": "Uzair Ali, Anton Gafurov, Muhammad Irfan, Qasim Shahzad, Yunseon Byun, Inyoung Kim*, Taik-Min Lee*",
     "title_en": "AI modeling of web tension dynamics and optimization of control parameters for roll-to-roll system",
     "venue_en": "The International Journal of Advanced Manufacturing Technology, 141(5), 2709-2724",
+    "jcr": "",
     "link": "",
     "highlight": false
   },
@@ -296,6 +301,7 @@
     "authors_en": "Wan Tae Lee, Yunseon Byun, Uzair Ali, Seung-Hyun Lee, Soonwoo Shin, Hyun Chul Kim*, Inyoung Kim*, Taik-Min Lee*",
     "title_en": "AI modeling of roll-to-roll coating system for manufacturing secondary battery electrodes",
     "venue_en": "Manufacturing Letters, 49, 42-50",
+    "jcr": "",
     "link": "",
     "highlight": false
   },

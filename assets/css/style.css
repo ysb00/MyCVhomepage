@@ -400,6 +400,19 @@ li.todo { margin: 0.3rem 0; }
 }
 .pub-venue { font-style: italic; }
 
+/* JCR 분위 배지. 게재지 줄 끝에 붙는다 (값이 있는 journal 항목에만 생긴다). */
+.pub-jcr {
+  display: inline-block;
+  margin-left: 0.45rem;
+  padding: 0.02rem 0.4rem;
+  border: 1px solid var(--border);
+  border-radius: 3px;
+  font-style: normal;
+  font-size: 0.8rem;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
 .pub-note { font-size: 0.86rem; color: var(--text-muted); }
 
 /* JSON 로드 실패 시 원인을 화면에 띄운다 (SPEC 5항).

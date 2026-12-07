@@ -79,6 +79,7 @@ research-site/
     "authors_en": "G. Hong, C. Kim, Y. Lee",
     "title_en": "Paper Title",
     "venue_en": "Journal Name 12(3), 45-67",
+    "jcr": "Q1, Top 8.2%",
     "link": "https://doi.org/...",
     "highlight": false
   }
@@ -92,6 +93,12 @@ research-site/
   (예: `Aerospace Science and Technology (in preparation)`)
 - `highlight`: `true` 이면 목록에서 강조 표시 (교신저자 논문, 대표 성과 등)
 - `link`: 없으면 `""`
+- `jcr`: 게재지의 JCR 분위. **`type: journal` 항목에만 둔다**
+  (학회 발표·특허에는 해당 개념이 없고, `working` 은 아직 게재가 확정되지 않았다)
+  - 표기는 `Q1` 또는 `Q1, Top 8.2%` 형식. 화면에서 게재지 줄 끝에 배지로 나온다
+  - 모르거나 해당 없으면 `""` — 이때는 배지가 아예 그려지지 않는다
+  - **분위는 매년 갱신된다.** 값을 적을 때 어느 판 기준인지 확인하고,
+    오래된 값이 남지 않도록 주기적으로 점검할 것
 - 화면 정렬: `year` 내림차순, 같은 해 안에서는 **배열 역순**(뒤에 있는 항목이 위)
   → 폰에서 파일 끝에 객체를 추가하면 그 해의 맨 위에 표시된다 (8항 갱신 시나리오와 맞추기 위함)
 - `working` 항목은 연도가 없으므로 `year` 를 `""` 로 두고,

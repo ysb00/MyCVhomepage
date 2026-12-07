@@ -60,6 +60,7 @@
     el.className = cls;
     el.textContent = text;
     parent.appendChild(el);
+    return el;
   }
 
   // 제목 한 줄. link 가 있으면 제목 자체를 링크로 만든다.
@@ -82,7 +83,17 @@
 
     appendTitle(box, field(item, 'title'), item.link ? String(item.link) : '');
     appendLine(box, 'pub-authors', field(item, 'authors'));
-    appendLine(box, 'pub-venue', field(item, 'venue'));
+    var venueEl = appendLine(box, 'pub-venue', field(item, 'venue'));
+
+    /* JCR 분위는 게재지 줄 끝에 배지로 붙인다 (journal 항목에만 값이 있다).
+       값이 비어 있으면 아무것도 그리지 않는다.
+       게재지가 없는 항목이면 배지만 따로 한 줄로 둔다. */
+    if (item.jcr) {
+      var badge = document.createElement('span');
+      badge.className = 'pub-jcr';
+      badge.textContent = String(item.jcr);
+      (venueEl || box).appendChild(badge);
+    }
     return box;
   }
 
