@@ -1,0 +1,407 @@
+% CV — 내용은 저장소의 홈페이지 데이터에서 옮겨 적은 것이다.
+%   Education / Work Experience / Teaching : index.html 의 Biography
+%   Honors                                 : data/awards.json
+%   Journal / Working / Conference / Patent: data/publications.json
+% 데이터를 고쳤으면 이 파일의 해당 부분도 함께 고쳐야 한다.
+%
+% 컴파일: 국문 항목이 있으므로 xelatex 또는 lualatex 으로 컴파일할 것.
+%   xelatex cv.tex
+% pdflatex 으로는 한글이 조판되지 않는다.
+
+\documentclass{clean_cv}
+
+% 국문 조판. clean_cv.cls 가 이미 폰트를 잡고 있다면 충돌할 수 있으니,
+% 그때는 \setmainhangulfont 등으로 조정할 것.
+\usepackage{kotex}
+
+% 아래 두 줄은 publications.bib 로 참고문헌을 뽑고 싶을 때 쓴다.
+% 지금은 각 섹션을 본문에 직접 적었으므로 꺼 두었다.
+% 유형별로 섹션을 나누려면 \printbibyear 만으로는 부족해(연도 필터만 있음)
+% clean_cv.cls 를 함께 손봐야 한다.
+% \addbibresource{publications.bib}
+% \highlightauthorname{Yunseon}{Y.}{Byun}
+
+\author{Yunseon Byun}
+\headlineposition{Senior Researcher}
+
+\begin{document}
+
+\maketitle
+
+\begin{center}
+\begin{tabular}{lll}
+    \faCenter{phone-alt} 042-868-7309 (TEL: 010-4929-0265) & \faCenter{envelope} \href{mailto:yunseon@kimm.re.kr}{yunseon@kimm.re.kr} \\
+    \faCenter{orcid} \href{https://orcid.org/0009-0004-3331-5938}{0009-0004-3331-5938} & \faCenter{globe} \url{https://ysb00.github.io/MyCVhomepage/} \\
+\end{tabular}
+\end{center}
+
+\vspace{-1.5em}
+
+\section{Education}
+
+\begin{datetabular}{9em}
+\dateentry{Mar 2019 -- Feb 2025}{
+\textbf{Korea University, Seoul, Republic of Korea}
+
+\textit{Ph.D., Industrial and Management Engineering}
+}
+\dateentry{Mar 2013 -- Feb 2017}{
+\textbf{Hanyang University, Ansan, Republic of Korea}
+
+\textit{B.S., Industrial and Management Engineering}
+}
+\end{datetabular}
+
+\section{Work Experience}
+
+\begin{datetabular}{9em}
+\dateentry{Jul 2025 -- Present}{
+\textbf{Korea Institute of Machinery \& Materials (KIMM) -- Daejeon, Republic of Korea}
+
+\textit{Senior Researcher, Dept.\ of Advanced Battery Manufacturing Systems, Nano-Convergence Research Division}
+}
+\dateentry{Feb 2025 -- Jul 2025}{
+\textbf{Korea Institute of Machinery \& Materials (KIMM) -- Daejeon, Republic of Korea}
+
+\textit{Postdoctoral Researcher, Dept.\ of Advanced Battery Manufacturing Systems, Nano-Convergence Research Division}
+}
+\dateentry{Sep 2023 -- Feb 2025}{
+\textbf{Chungnam National University -- Daejeon, Republic of Korea}
+
+\textit{Adjunct Lecturer, Digital Water AI Dept.}
+}
+\dateentry{Jan 2017 -- Jul 2018}{
+\textbf{BISTel -- Seoul, Republic of Korea}
+
+\textit{Junior Assistant, Global Service Dept.}
+}
+\end{datetabular}
+
+% Research Projects 는 홈페이지 갱신 후에 넣기로 했다 (projects.html 기준 8건).
+% \section{Research Projects}
+
+\section{Leadership and Teaching Experience}
+
+\begin{datetabular}{9em}
+\dateentry{2023 -- 2024}{
+\textbf{Machine Learning and Applications}
+
+\textit{Chungnam National University, Digital Water AI Dept.}
+}
+\dateentry{2024}{
+\textbf{Environmental Data Management and Programming}
+
+\textit{Chungnam National University, Digital Water AI Dept.}
+}
+\dateentry{2024}{
+\textbf{Digital Twin Engineering}
+
+\textit{Chungnam National University, Digital Water AI Dept.}
+}
+\end{datetabular}
+
+\section{Honors}
+\begin{datetabular}{4em}
+\dateentry{Dec 2025}{
+\textbf{Future 생산제조기술인상 — “롤투롤 생산 공정의 스마트 제조 구현을 위한 AI 모델링과 데이터 활용 전략”}
+
+한국생산제조학회 추계학술대회
+}
+\dateentry{Jan 2024}{
+\textbf{Excellence Award — “Discovering the smart city service for metropolitan living area unit beyond administrative districts”}
+
+AI Convergence and Applied Technology Idea Competition, Korea Electronics Technology Institute (KETI)
+}
+\dateentry{Jun 2023}{
+\textbf{gPBL Fellowship — “Proposal of technology for the re-use of older electric vehicle batteries”}
+
+Korea University--Korea Automotive Technology Institute gPBL Idea Competition
+}
+\dateentry{Dec 2022}{
+\textbf{iPBL Fellowship — “Proposal of new mask sheet through the investigation on cosmetic regulations”}
+
+Korea University--L\&P Cosmetic iPBL Idea Competition
+}
+\dateentry{Oct 2022}{
+\textbf{Participation Award — “Finding new value of water purifier using artificial intelligence”}
+
+Korea University--LG Electronics iPBL Idea Competition
+}
+\dateentry{Oct 2022}{
+\textbf{iPBL Fellowship — “Development of an automated sensory inspection system to address odor issues in PCR and Super Absorbent Polymer (SAP) products”}
+
+Korea University--LG Chemistry iPBL Idea Competition
+}
+\dateentry{Sep 2022}{
+\textbf{Excellent Dissertation Award — “Pattern classification for small-sized defects using multi-head CNN in semiconductor manufacturing”}
+
+Korea University--Samsung Electronics Industry-Academic Cooperation Exchange Meeting
+}
+\dateentry{Jul 2021}{
+\textbf{Outstanding Research Team — “Development of Smart Pole start-up guidelines for revitalizing local marketing area”}
+
+The 2nd Smart Pole Idea Contest, Korea University
+}
+\end{datetabular}
+
+\section{Journal Articles}
+\begin{datetabular}{2em}
+\dateentry{2026}{
+Wan Tae Lee, \textbf{Yunseon Byun}, Uzair Ali, Seung-Hyun Lee, Soonwoo Shin, Hyun Chul Kim*, Inyoung Kim*, Taik-Min Lee*.
+\textit{AI modeling of roll-to-roll coating system for manufacturing secondary battery electrodes}.
+Manufacturing Letters, 49, 42--50 [JCR Q3]
+
+이완태, \textbf{변윤선}, Uzair Ali, 이승현, 신순우, 김현철*, 김인영*, 이택민*.
+\textit{코팅 공정 AI 모델을 위한 데이터 전처리 알고리즘 개발}.
+한국정밀공학회지, 43(5), 405--412
+}
+\dateentry{2025}{
+Uzair Ali, Anton Gafurov, Muhammad Irfan, Qasim Shahzad, \textbf{Yunseon Byun}, Inyoung Kim*, Taik-Min Lee*.
+\textit{AI modeling of web tension dynamics and optimization of control parameters for roll-to-roll system}.
+The International Journal of Advanced Manufacturing Technology, 141(5), 2709--2724 [JCR Q2]
+
+Gon Kim, Kyuchang Chang, \textbf{Yunseon Byun}, Jun-Geol Baek*.
+\textit{Autonomous PID tuning: Two-phase reinforcement learning through adversarial imitation learning under imperfect demonstrations}.
+IEEE Transactions on Automation Science and Engineering [JCR Q1, Top 12.50\%]
+
+Junyong Lee, \textbf{Yunseon Byun}, Byoungmo Koo, Jun-Geol Baek*.
+\textit{Memory augmented coherent probabilistic forecasts for hierarchically related time series}.
+Neurocomputing, 653, 131075 [JCR Q1, Top 20.48\%]
+
+\textbf{Yunseon Byun}, Daeju Maeng, Jun-Geol Baek*.
+\textit{Unsupervised fault detection using frequency-wise angular filtering in contaminated vibration signals}.
+International Journal of Production Research, 63(10), 3733--3759 [JCR Q1, Top 8.26\%]
+}
+\dateentry{2021}{
+\textbf{Yunseon Byun}, Jun-Geol Baek*.
+\textit{Pattern classification for small-sized defects using multi-head CNN in semiconductor manufacturing}.
+International Journal of Precision Engineering and Manufacturing, 22, 1681--1691 [JCR Q1, Top 23.91\%]
+}
+\end{datetabular}
+
+\section{Working Papers}
+\begin{datetabular}{2em}
+\dateentry{}{
+Muhammad Irfan, Uzair Ali, Qasim Shahzad, \textbf{Yunseon Byun}, Seung-Hyun Lee, Inyoung Kim*, Taik-Min Lee*.
+\textit{Digital twin-integrated AI modeling and adaptive PI gain optimization for rewinder tension control in roll-to-roll manufacturing}.
+International Journal of Precision Engineering and Manufacturing (accepted)
+
+Liupeng, Jae Uk Choi, \textbf{Yunseon Byun}*, Seung Hwan Park*.
+\textit{Spindle load-based tool wear monitoring in CNC mass production: A global and local feature engineering approach}.
+Results in Engineering (under review)
+
+\textbf{Yunseon Byun}, Muhammad Irfan, Wan Tae Lee, Uzair Ali, Seung-Hyun Lee, Soonwoo Shin, Hyun Chul Kim*, Inyoung Kim*, Taik-Min Lee*.
+\textit{Domain-aware data-to-model pipeline for mass loading prediction in roll-to-roll slot-die coating process}.
+Computers in Industry (under review)
+
+Jaeyoung Kim*, \textbf{Yunseon Byun}, Kyung-Rok Kim, Hyunchang Kim, Dongwoo Kang.
+\textit{Physics-guided deep learning for web tension prediction in roll-to-roll continuous manufacturing systems}.
+Advances in Engineering Software (under review)
+
+Wonhwa Choi, \textbf{Yunseon Byun}, Kyeonggeun Park, Kwan-Yong Park, Jun-Geol Baek*.
+\textit{SAFE: Selective adaptive frequency-bin exclusion for contamination-robust vibration anomaly detection}.
+Advanced Engineering Informatics (under review)
+
+Byoungmo Koo, Jinhyeok Lee, \textbf{Yunseon Byun}, Geuntae Yoo, Jun-Geol Baek*.
+\textit{Remaining useful life prediction under uncertain stage transitions via disentangled degradation pattern alignment}.
+Advanced Engineering Informatics (under review)
+
+Kwan-Yong Park‡, Soyoung Park‡, \textbf{Yunseon Byun}, Jun-Geol Baek*.
+\textit{BW-TabPFGen: Bin-wise TabPFGen-based augmentation of imbalanced semiconductor yield data with gradient-based defect factor analysis}.
+Engineering Applications of Artificial Intelligence (under review)
+
+Uzair Ali, Muhammad Irfan, Qasim Shahzad, \textbf{Yunseon Byun}, Taik-Min Lee*, Inyoung Kim*.
+\textit{Investigating LLM-guided weight editing for cross-machine adaptation of neural surrogate models in roll-to-roll manufacturing}.
+Journal of Manufacturing Systems (under review)
+
+Muhammad Irfan, Uzair Ali, Qasim Shahzad, \textbf{Yunseon Byun}, Youngmin Kim, Seung-Hyun Lee, Inyoung Kim*, Taik-Min Lee*.
+\textit{A multi-agent large language model architecture for planning, executing and analyzing experiments on roll-to-roll manufacturing lines}.
+Journal of Intelligent Manufacturing (under review)
+
+Qasim Shahzad, Uzair Ali, Muhammad Irfan, \textbf{Yunseon Byun}, Taik-Min Lee*, Inyoung Kim*.
+\textit{Real-time web tension anomaly detection in roll-to-roll manufacturing systems using hybrid sequential modeling and digital twin integration}.
+Journal of Manufacturing Systems (under review)
+
+Uzair Ali, Muhammad Irfan, Qasim Shahzad, \textbf{Yunseon Byun}, Inyoung Kim*, Taik-Min Lee*.
+\textit{Hybrid Bayesian optimization for deep neural network architecture search in roll-to-roll system modeling}.
+Journal of Intelligent Manufacturing (under review)
+
+\textbf{Yunseon Byun}*, Youngmin Kim, Inyoung Kim, Taik-Min Lee.
+\textit{Speed-adaptive steady-state identification of roll-to-roll web tension via rotation-order-aware contrastive learning}.
+In preparation
+
+\textbf{Yunseon Byun}*, Taik-Min Lee, Inyoung Kim.
+\textit{Machine learning-based thermal field estimation for drying process monitoring in roll-to-roll slot-die coating}.
+In preparation
+
+Hyo Beom Heo, Wooseok Jeong, \textbf{Yunseon Byun}, Sangjo Kim, Hong-Jip Kim, Seung Hwan Park*.
+\textit{Enhancing PHM for aircraft turbofan engines: Fuel system modeling with AMESim and data-driven diagnostic labeling}.
+In preparation
+}
+\end{datetabular}
+
+\section{Conference Presentations}
+\begin{datetabular}{2em}
+\dateentry{2026}{
+Qasim Shahzad, \textbf{변윤선}, 이택민*, 김인영*.
+\textit{전이 학습 기반 롤투롤 PI 제어기 튜닝}.
+2026 한국생산제조학회 학술발표대회 논문집, 361--361
+
+김주연, 이민형, \textbf{변윤선}, 이승현, 김인영*, 이택민*.
+\textit{생성형 AI 에이전트 기반 제조 장비의 설계 자동화 프레임워크}.
+2026 한국생산제조학회 학술발표대회 논문집, 292--292
+
+Qasim Shahzad, \textbf{변윤선}, 김인영*, 이택민*.
+\textit{롤투롤 (R2R) 시스템의 디지털 트윈 (DT) 및 장력 모델링}.
+2026 한국생산제조학회 학술발표대회 논문집, 298--298
+
+\textbf{변윤선}.
+\textit{상이한 장비 조건에 적용 가능한 롤투롤 장비의 장력 안정화 구간 식별 알고리즘}.
+2026 대한산업공학회 추계학술대회 논문집
+
+\textbf{Yunseon Byun}*, Taik-Min Lee, Inyoung Kim.
+\textit{Condition-aware steady-state identification via representation learning for reliable roll-to-roll process monitoring}.
+2026 INFORMS Annual Meeting, San Francisco, USA
+}
+\dateentry{2025}{
+김준협, 송성훈, 이승민, 안민기, 허효범, \textbf{변윤선}, 박승환*.
+\textit{반도체 CMP 공정에서의 신뢰성 있는 MRR 예측 모델링 기법}.
+2025 한국신뢰성학회 학술대회논문집, 80--80
+
+\textbf{변윤선}*, 이택민, 김인영.
+\textit{롤투롤 생산 공정의 스마트 제조 구현을 위한 AI 모델링과 데이터 활용 전략}.
+2025 한국생산제조학회 학술발표대회 논문집, 6--6
+
+\textbf{변윤선}*, 이택민, 김인영.
+\textit{롤투롤 공정 데이터 품질 확보와 AI 최적화를 통한 제조 장비 신뢰성 향상}.
+2025 한국신뢰성학회 학술대회논문집, 39--39
+
+\textbf{변윤선}, Qasim Shahzad, Uzair Ali, Muhammad Irfan, 이완태, 이택민*, 김인영*.
+\textit{공정 조건 변동을 고려한 AI 기반 롤투롤 인쇄장비 장력 안정성 분석 모델링}.
+2025 대한산업공학회 춘계공동학술대회 논문집, 1612--1619
+
+이완태, \textbf{변윤선}, Uzair Ali, 이승현, 신순우, 김현철*, 김인영*, 이택민*.
+\textit{코팅 공정의 데이터기반 파티셔닝 알고리즘에 대한 연구}.
+2025 한국생산제조학회 학술발표대회 논문집, 406--406
+
+Byoungmo Koo, \textbf{Yunseon Byun}, Jun-Geol Baek*.
+\textit{Decomposed degradation pattern alignment for domain adaptation in machine remaining useful life prediction}.
+2025 International Conference on Artificial Intelligence in Information and Communication (ICAIIC), Fukuoka, Japan
+}
+\dateentry{2024}{
+\textbf{Yunseon Byun}, Jun-Geol Baek*.
+\textit{Selective filtering-based label correction techniques of multivariate time series data for facility condition diagnosis}.
+2024 Spring Conference of Korean Institute of Industrial Engineers (KIIE), Yeosu, Korea
+}
+\dateentry{2023}{
+\textbf{Yunseon Byun}, Jun-Geol Baek*.
+\textit{Unsupervised anomaly detection considering angle-wise relational function in latent space of time series data}.
+2023 International Conference on Production Research (ICPR), Cluj-Napoca, Romania
+
+Yeseul Lee, \textbf{Yunseon Byun}, Jun-Geol Baek*.
+\textit{Time series anomaly detection using contrastive learning based one-class classification}.
+2023 International Conference on Artificial Intelligence in Information and Communication (ICAIIC), Bali, Indonesia
+
+Junyong Lee, \textbf{Yunseon Byun}, Jun-Geol Baek*.
+\textit{Long-term time series prediction using multi-scale attention mechanism}.
+2023 Fall Conference of Korean Institute of Industrial Engineers (KIIE), Seoul, Korea
+
+Byoungmo Koo, \textbf{Yunseon Byun}, Jun-Geol Baek*.
+\textit{Weakly-supervised semantic segmentation for small defects in industrial images}.
+2023 Fall Conference of Korean Institute of Industrial Engineers (KIIE), Seoul, Korea
+
+Hyo Beom Heo, Wooseok Jeong, Hong-Jip Kim*, Seung Hwan Park*, \textbf{Yunseon Byun}, Sangjo Kim.
+\textit{Development of fault detection and diagnosis models of aircraft turbofan fuel system}.
+2023 Spring Conference of Korean Society of Propulsion Engineers (KSPE), Jeju, Korea
+}
+\dateentry{2022}{
+\textbf{Yunseon Byun}, Jun-Geol Baek*.
+\textit{CNN-based single-type defect fusion network for mixed-type defects pattern recognition on wafer bin maps}.
+2022 International Symposium on Precision Engineering and Sustainable Manufacturing (PRESM), Jeju, Korea
+
+\textbf{Yunseon Byun}, Jun-Geol Baek*.
+\textit{Image synthesis with single-type patterns for mixed-type pattern recognition on wafer bin maps}.
+2022 International Conference on Artificial Intelligence in Information and Communication (ICAIIC), Jeju, Korea
+
+\textbf{Yunseon Byun}, Jun-Geol Baek*, Hyo Beom Heo, Seung Hwan Park*, Hyeon-Seok Shim.
+\textit{Health index selection method of fault detection model for aircraft turbofan fuel system}.
+2022 Fall Conference of Korean Institute of Information Technology (KIIT), Jeju, Korea
+
+\textbf{Yunseon Byun}, Kwan-Yong Park, Jiwon Moon, Jihyun Kim, Jun-Geol Baek*.
+\textit{Semi-supervised defect detection on circular tube X-ray images using Faster contrast-based Augmented R-CNN (Faster AR-CNN)}.
+2022 Spring Conference of Korean Institute of Industrial Engineers (KIIE), Seoul, Korea
+}
+\dateentry{2021}{
+\textbf{Yunseon Byun}, Jun-Geol Baek*.
+\textit{Contrastive CNN for mixed-type pattern recognition with single-type pattern on wafer bin maps}.
+2021 European Conference on Operational Research (EURO), Athens, Greece
+}
+\dateentry{2020}{
+Seunghwan Song, Kyuchang Chang, Woo Young Hwang, \textbf{Yunseon Byun}, Jun-Geol Baek*.
+\textit{MaDGAN: Generative adversarial networks in manufacturing defect image synthesis}.
+2020 International Symposium on Precision Engineering and Sustainable Manufacturing (PRESM), Seoul, Korea
+
+\textbf{Yunseon Byun}, Jun-Geol Baek*.
+\textit{Pattern recognition for the small size defects using image feature extraction and concatenation in manufacturing processes}.
+2020 International Symposium on Precision Engineering and Sustainable Manufacturing (PRESM), Seoul, Korea
+
+\textbf{Yunseon Byun}, Jun-Geol Baek*.
+\textit{Mixed pattern recognition methodology on wafer maps with pre-trained convolutional neural networks}.
+2020 International Conference on Agents and Artificial Intelligence (ICAART), Valletta, Malta
+
+\textbf{Yunseon Byun}, Jun-Geol Baek*.
+\textit{Defect pattern classification using rotated-sum image feature concatenation on wafer bin maps}.
+2020 Fall Conference of Korean Institute of Industrial Engineers (KIIE), Seoul, Korea
+}
+\dateentry{2019}{
+\textbf{Yunseon Byun}, Jun-Geol Baek*.
+\textit{Probability-based mixed pattern recognition using pre-trained convolutional neural networks}.
+2019 Fall Conference of Korean Institute of Industrial Engineers (KIIE), Seoul, Korea
+}
+\end{datetabular}
+
+\section{Patents}
+\begin{datetabular}{2em}
+\dateentry{2026}{
+\textbf{변윤선}, 김인영, 이택민, 김용민.
+\textit{롤 회전각 기준 주파수 분석을 이용한 롤투롤 장비의 장력 상태 자동 구분 방법 및 장치}.
+KR Patent (pending)
+
+이승현, 이택민, 김인영, \textbf{변윤선}, 김용민, 장윤석, 조정대.
+\textit{설비 변경에 따른 롤투롤 장비의 물리계수의 선택적 재식별 및 제어모델 갱신 방법}.
+KR Patent (pending)
+
+\textbf{변윤선}, 이택민, 김인영, 이승현, Uzair Ali.
+\textit{연속공정 특성을 반영한 롤투롤 장비 데이터의 인공지능 학습용 전처리 파이프라인 방법 및 장치}.
+KR Patent (pending)
+
+\textbf{변윤선}, 이택민, 김인영, 이승현, 김용민.
+\textit{다중 AI 에이전트 협업형 압연롤 모듈 자동 설계 시스템}.
+KR Patent (pending)
+
+김재영, 김경록, 김현창, 강동우, \textbf{변윤선}, 이택민.
+\textit{롤투롤 연속제조시스템의 장력 변화량을 이용한 장력 예측 방법 및 장치}.
+KR Patent, App. 10-2026-0197423 (pending)
+
+백준걸, 김진영, 문지원, 박경근, 박관용, \textbf{변윤선}, 최원화.
+\textit{전자 장치, 기록매체 및 그의 대상 설비 이상 진단 방법}.
+KR Patent (pending)
+}
+\dateentry{2025}{
+백준걸, \textbf{변윤선}, 박관용, 문지원, 박경근, 최원화, 김진영.
+\textit{다변량 시계열 데이터 기반 이상 탐지 및 사전 이상 탐지를 위한 전처리 및 분석 방법}.
+KR Patent, App. 10-2025-0189615 (pending)
+}
+\dateentry{2024}{
+김홍집, 박승환, 정우석, 허효범, \textbf{변윤선}, 김상조.
+\textit{항공기 터보팬 연료 시스템의 결함을 검출하고 진단하는 방법}.
+KR Patent, App. 10-2024-0120166 (pending)
+}
+\dateentry{2020}{
+백준걸, \textbf{변윤선}.
+\textit{CNNs 알고리즘을 활용한 혼합 패턴 이미지 분류 방법론}.
+KR Patent, App. 10-2020-0106338 (pending)
+}
+\end{datetabular}
+
+\end{document}
