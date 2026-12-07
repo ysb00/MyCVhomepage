@@ -330,14 +330,24 @@
     "id": "2026-pate-01",
     "year": 2026,
     "type": "patent",
-    "authors_en": "김재영, 김경록, 김현창, 강동우, 변윤선, 이택민",
-    "title_en": "롤투롤 연속제조시스템의 장력 변화량을 이용한 장력 예측 방법 및 장치",
+    "authors_en": "백준걸, 김진영, 문지원, 박경근, 박관용, 변윤선, 최원화",
+    "title_en": "전자 장치, 기록매체 및 그의 대상 설비 이상 진단 방법",
     "venue_en": "KR Patent (pending)",
     "link": "",
     "highlight": false
   },
   {
     "id": "2026-pate-02",
+    "year": 2026,
+    "type": "patent",
+    "authors_en": "김재영, 김경록, 김현창, 강동우, 변윤선, 이택민",
+    "title_en": "롤투롤 연속제조시스템의 장력 변화량을 이용한 장력 예측 방법 및 장치",
+    "venue_en": "KR Patent, App. 10-2026-0197423 (pending)",
+    "link": "",
+    "highlight": false
+  },
+  {
+    "id": "2026-pate-03",
     "year": 2026,
     "type": "patent",
     "authors_en": "변윤선, 이택민, 김인영, 이승현, 김용민",
@@ -533,6 +543,36 @@
     "authors_en": "Qasim Shahzad, 변윤선, 이택민*, 김인영*",
     "title_en": "전이 학습 기반 롤투롤 PI 제어기 튜닝",
     "venue_en": "2026 한국생산제조학회 학술발표대회 논문집, 361-361",
+    "link": "",
+    "highlight": false
+  },
+  {
+    "id": "2026-pate-04",
+    "year": 2026,
+    "type": "patent",
+    "authors_en": "변윤선, 이택민, 김인영, 이승현, Uzair Ali",
+    "title_en": "연속공정 특성을 반영한 롤투롤 장비 데이터의 인공지능 학습용 전처리 파이프라인 방법 및 장치",
+    "venue_en": "KR Patent (pending)",
+    "link": "",
+    "highlight": false
+  },
+  {
+    "id": "2026-pate-05",
+    "year": 2026,
+    "type": "patent",
+    "authors_en": "이승현, 이택민, 김인영, 변윤선, 김용민, 장윤석, 조정대",
+    "title_en": "설비 변경에 따른 롤투롤 장비의 물리계수의 선택적 재식별 및 제어모델 갱신 방법",
+    "venue_en": "KR Patent (pending)",
+    "link": "",
+    "highlight": false
+  },
+  {
+    "id": "2026-pate-06",
+    "year": 2026,
+    "type": "patent",
+    "authors_en": "변윤선, 김인영, 이택민, 김용민",
+    "title_en": "롤 회전각 기준 주파수 분석을 이용한 롤투롤 장비의 장력 상태 자동 구분 방법 및 장치",
+    "venue_en": "KR Patent (pending)",
     "link": "",
     "highlight": false
   }
