@@ -474,5 +474,55 @@
     "venue_en": "Results in Engineering (under review)",
     "link": "",
     "highlight": false
+  },
+  {
+    "id": "2026-conf-01",
+    "year": 2026,
+    "type": "conference",
+    "authors_en": "변윤선",
+    "title_en": "상이한 장비 조건에 적용 가능한 롤투롤 장비의 장력 안정화 구간 식별 알고리즘",
+    "venue_en": "2026 대한산업공학회 추계학술대회 논문집",
+    "link": "",
+    "highlight": false
+  },
+  {
+    "id": "2026-conf-02",
+    "year": 2026,
+    "type": "conference",
+    "authors_en": "Yunseon Byun*, Taik-Min Lee, Inyoung Kim",
+    "title_en": "Condition-aware steady-state identification via representation learning for reliable roll-to-roll process monitoring",
+    "venue_en": "2026 INFORMS Annual Meeting, San Francisco, USA",
+    "link": "",
+    "highlight": false
+  },
+  {
+    "id": "2026-conf-03",
+    "year": 2026,
+    "type": "conference",
+    "authors_en": "Qasim Shahzad, 변윤선, 김인영*, 이택민*",
+    "title_en": "롤투롤 (R2R) 시스템의 디지털 트윈 (DT) 및 장력 모델링",
+    "venue_en": "2026 한국생산제조학회 학술발표대회 논문집, 298-298",
+    "link": "",
+    "highlight": false
+  },
+  {
+    "id": "2026-conf-04",
+    "year": 2026,
+    "type": "conference",
+    "authors_en": "김주연, 이민형, 변윤선, 이승현, 김인영*, 이택민*",
+    "title_en": "생성형 AI 에이전트 기반 제조 장비의 설계 자동화 프레임워크",
+    "venue_en": "2026 한국생산제조학회 학술발표대회 논문집, 292-292",
+    "link": "",
+    "highlight": false
+  },
+  {
+    "id": "2026-conf-05",
+    "year": 2026,
+    "type": "conference",
+    "authors_en": "Qasim Shahzad, 변윤선, 이택민*, 김인영*",
+    "title_en": "전이 학습 기반 롤투롤 PI 제어기 튜닝",
+    "venue_en": "2026 한국생산제조학회 학술발표대회 논문집, 361-361",
+    "link": "",
+    "highlight": false
   }
 ]
