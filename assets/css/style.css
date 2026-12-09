@@ -221,13 +221,14 @@ main ul li { padding: 0.12rem 0; }
 }
 
 .name-en {
-  display: block;
+  display: inline;
   font-family: var(--sans);
-  font-size: 0.9rem;
+  font-size: 1.15rem;
   font-weight: 400;
   color: var(--text-muted);
   letter-spacing: 0;
-  margin-top: 0.2rem;
+  margin-left: 0.5rem;
+  white-space: nowrap;   /* 이름이 좁은 화면에서 글자 단위로 끊기지 않도록 */
 }
 
 .affiliation { margin: 0.5rem 0 0; line-height: 1.55; }
