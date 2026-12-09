@@ -108,7 +108,7 @@ index.html / research.html /
 publications.html / projects.html                4개 탭
 data/publications.json                           논문 · 학회 발표 · 특허
 data/awards.json                                 수상
-assets/css/style.css                             스타일 (다크모드 포함)
+assets/css/style.css                             스타일
 assets/js/layout.js                              헤더(탭 바) · 푸터 주입
 assets/js/render.js                              JSON 로드 및 목록 렌더링
 assets/cv/cv.pdf                                 CV (파일명 고정)
