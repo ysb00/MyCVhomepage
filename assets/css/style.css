@@ -233,6 +233,17 @@ main ul li { padding: 0.12rem 0; }
 
 .affiliation { margin: 1.8rem 0 0; line-height: 1.55; }
 
+/* 소속 세부 조직. 직함·기관보다 한 단계 낮춰 보이도록 작게, 흐리게 둔다 */
+.affiliation-unit {
+  margin: 0.35rem 0 0;
+  font-size: 0.92em;
+  line-height: 1.5;
+  color: var(--text-muted);
+}
+
+/* 기관 뒤의 보충 설명 "(정부출연연구원)" */
+.affil-note { color: var(--text-muted); }
+
 /* 기관 로고. 이름 바로 아래에 둔다.
    원본 로고의 배경이 흰색이라, 밝은 테마(--bg #ffffff)에서는 배경과 같아 경계가 보이지 않지만
    어두운 테마에서는 흰 판으로 떠 보인다. 여백과 둥근 모서리를 주어 의도된 카드로 읽히게 했다. */
