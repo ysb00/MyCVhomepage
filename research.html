@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Research — Yunseon Byun</title>
-<meta name="description" content="Research areas of Yunseon Byun — AI algorithms for insufficient labeled data, industrial AI applications, and selected projects in smart manufacturing.">
+<meta name="description" content="Research of Yunseon Byun — monitoring, fault diagnosis, and predictive modeling for manufacturing processes and production equipment.">
 <meta property="og:type" content="article">
 <meta property="og:title" content="Research — Yunseon Byun">
-<meta property="og:description" content="Research areas of Yunseon Byun — AI algorithms for insufficient labeled data, industrial AI applications, and selected projects in smart manufacturing.">
+<meta property="og:description" content="Research of Yunseon Byun — monitoring, fault diagnosis, and predictive modeling for manufacturing processes and production equipment.">
 <meta property="og:url" content="https://ysb00.github.io/MyCVhomepage/research.html">
 <meta property="og:locale" content="en_US">
 <link rel="stylesheet" href="assets/css/style.css">
@@ -38,20 +38,53 @@
 
     <!-- 이 페이지의 본문은 전부 HTML 에 직접 쓴다 (검색 노출 확보, SPEC 4항).
          주제를 늘리려면 h2 블록을 복사한다. h2 를 추가하면 좌측 목차에 자동으로 나타난다.
-         그림이 필요하면 assets/img/research/ 에 넣고 <img> 로 참조한다. -->
+         그림이 필요하면 assets/img/research/ 에 넣고 <img> 로 참조한다.
 
-    <h2>AI algorithms for insufficient labeled data</h2>
+         2026-12 개편: 기존에는 "AI algorithms" / "Industrial AI applications" 두 축이어서
+         AI 기법이 앞에 오는 구성이었다. 연구 대상인 공정·장비를 축으로 바꾸고,
+         알고리즘 쪽은 그 아래 한 절로 내렸다. 서두 문단은 Home 의 Research Interests 와 같은 원고다. -->
+
+    <p class="justify">My research focuses on manufacturing processes and production equipment, with artificial intelligence and data analytics serving as enabling methods for process monitoring, fault diagnosis, and predictive modeling. A particular emphasis is placed on domain-informed algorithm development that addresses the inherent challenges of industrial systems, including limited and unreliable labeled data, measurement noise and uncertainty, variations in operating conditions, and process- and equipment-specific dynamics. The overarching objective is to develop methods that systematically incorporate the physical and operational characteristics of manufacturing systems, with applicability to real-world production environments as a fundamental design requirement.</p>
+
+    <h2>Roll-to-roll manufacturing of battery electrodes</h2>
     <ul>
-      <li>Unsupervised fault detection with noisy signals</li>
-      <li>Multiple fault classification for data with high uncertainty</li>
-      <li>Mixed pattern recognition using multiple single patterns</li>
+      <li>Mass loading and coating quality prediction in slot-die coating</li>
+      <li>Thermal field estimation for drying process monitoring</li>
+      <li>Roll thickness and density prediction in calendering under varying operating conditions</li>
+      <li>Web tension dynamics modeling and control parameter optimization</li>
+      <li>Steady-state identification of web tension across machines and operating speeds</li>
+      <li>Digital twin integration for equipment monitoring and control</li>
     </ul>
 
-    <h2>Industrial AI applications</h2>
+    <h2>Equipment condition monitoring and fault diagnosis</h2>
     <ul>
-      <li>Fault detection and classification for smart manufacturing</li>
-      <li>Domain-specific representation learning for manufacturing processes</li>
-      <li>Fault analysis with explainable AI</li>
+      <li>Unsupervised fault detection from vibration signals contaminated by process noise</li>
+      <li>Fault type detection in battery lamination from multivariate time series</li>
+      <li>Remaining useful life prediction under uncertain degradation stages</li>
+      <li>Root-cause analysis of equipment faults with explainable machine learning</li>
+    </ul>
+
+    <h2>Defect and quality inspection in manufacturing</h2>
+    <ul>
+      <li>Mixed-type defect pattern recognition on semiconductor wafer bin maps</li>
+      <li>Classification of small-sized defects with multi-head convolutional networks</li>
+      <li>Yield data augmentation and defect factor analysis for imbalanced processes</li>
+      <li>Tool wear monitoring from spindle load signals in CNC mass production</li>
+    </ul>
+
+    <h2>Algorithms for the constraints of industrial data</h2>
+    <ul>
+      <li>Learning with insufficient or unreliable labels</li>
+      <li>Robustness to measurement noise and signal contamination</li>
+      <li>Adaptation across varying operating conditions and across machines</li>
+      <li>Domain- and physics-informed model design</li>
+    </ul>
+
+    <h2>AI agents for equipment design and operation</h2>
+    <ul>
+      <li>LLM-guided design automation for rolling mill roll modules</li>
+      <li>Multi-agent planning and execution of experiments on roll-to-roll lines</li>
+      <li>Cross-machine adaptation of neural surrogate models</li>
     </ul>
 
   </main>
