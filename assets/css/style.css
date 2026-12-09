@@ -1,7 +1,8 @@
 /* 개인 연구 홈페이지 스타일
    - 외부 폰트/CDN 을 쓰지 않는다 (SPEC 1항). 시스템 내장 서체만 사용한다.
-   - 색은 CSS 변수로 두고, 다크모드는 prefers-color-scheme 으로 변수만 교체한다.
-     (JS 토글 버튼은 두지 않는다. 상태 저장이 필요해져 구조가 복잡해진다)
+   - 색은 CSS 변수로 둔다. 밝은 테마 하나만 쓴다 (2026-12, 다크모드 제거).
+     :root 의 color-scheme: light 는 OS 가 다크모드일 때 브라우저가 스크롤바나
+     기본 폼 요소를 임의로 어둡게 바꾸지 않도록 알려주는 선언이다.
    - 레이아웃: 좌측 고정 열(.side) + 우측 본문(main) 2단.
      좁은 화면에서는 1단으로 쌓인다. */
 
@@ -20,21 +21,8 @@
   --side-width: 17rem;
   --serif: Georgia, "Times New Roman", "Noto Serif KR", "Apple SD Gothic Neo", serif;
   --sans: system-ui, -apple-system, "Segoe UI", "Malgun Gothic", "Noto Sans KR", sans-serif;
-}
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --bg: #15171a;
-    --bg-soft: #1d2024;
-    --text: #e7e6e2;
-    --text-muted: #9b9ba3;
-    --border: #2d3137;
-    --border-strong: #3d424a;
-    --accent: #8ab4dd;
-    --todo-bg: #292416;
-    --todo-border: #4c421e;
-    --todo-text: #d5c489;
-  }
+  color-scheme: light;
 }
 
 * { box-sizing: border-box; }
@@ -253,19 +241,13 @@ main ul li { padding: 0.12rem 0; }
   white-space: nowrap;
 }
 
-/* 기관 로고. 이름 바로 아래에 둔다.
-   원본 로고의 배경이 흰색이라, 밝은 테마(--bg #ffffff)에서는 배경과 같아 경계가 보이지 않지만
-   어두운 테마에서는 흰 판으로 떠 보인다. 여백과 둥근 모서리를 주어 의도된 카드로 읽히게 했다. */
+/* 기관 로고. 원본 배경이 흰색인데 페이지 배경도 흰색이라 경계가 보이지 않는다 */
 .org-logo {
   display: block;
   width: 100%;
   max-width: 230px;
   height: auto;
   margin: 1.1rem 0 0;
-  background: #ffffff;
-  padding: 0.45rem 0.55rem;
-  border-radius: 4px;
-  box-sizing: border-box;
 }
 
 
