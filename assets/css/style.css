@@ -178,6 +178,15 @@ h3 {
 
 p { margin: 0.7rem 0; }
 
+/* 본문 설명 문단의 양쪽 맞춤. 문단마다 class="justify" 를 붙여서 쓴다.
+   좁은 화면에서 단어 사이가 과하게 벌어지지 않도록 하이픈 분철을 함께 켠다
+   (분철은 html 의 lang 속성을 기준으로 동작한다). */
+.justify {
+  text-align: justify;
+  -webkit-hyphens: auto;
+  hyphens: auto;
+}
+
 /* 본문의 일반 불릿 목록 (연구 분야 페이지의 주제 항목 등) */
 main ul { margin: 0.6rem 0; padding-left: 1.15rem; }
 main ul li { padding: 0.12rem 0; }

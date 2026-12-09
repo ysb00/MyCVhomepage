@@ -225,16 +225,6 @@
     "highlight": false
   },
   {
-    "id": "2024-pate-01",
-    "year": 2026,
-    "type": "patent",
-    "authors_en": "김홍집, 박승환, 정우석, 허효범, 변윤선, 김상조",
-    "title_en": "항공기 터보팬 연료 시스템의 결함을 검출하고 진단하는 방법",
-    "venue_en": "KR Patent, Reg. 10-3060043 (App. 10-2024-0120166)",
-    "link": "",
-    "highlight": false
-  },
-  {
     "id": "2025-conf-01",
     "year": 2025,
     "type": "conference",
@@ -573,6 +563,16 @@
     "authors_en": "변윤선, 김인영, 이택민, 김용민",
     "title_en": "롤 회전각 기준 주파수 분석을 이용한 롤투롤 장비의 장력 상태 자동 구분 방법 및 장치",
     "venue_en": "KR Patent (pending)",
+    "link": "",
+    "highlight": false
+  },
+  {
+    "id": "2024-pate-01",
+    "year": 2026,
+    "type": "patent",
+    "authors_en": "김홍집, 박승환, 정우석, 허효범, 변윤선, 김상조",
+    "title_en": "항공기 터보팬 연료 시스템의 결함을 검출하고 진단하는 방법",
+    "venue_en": "KR Patent, Reg. 10-3060043 (App. 10-2024-0120166)",
     "link": "",
     "highlight": false
   }
