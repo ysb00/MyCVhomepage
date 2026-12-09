@@ -231,7 +231,7 @@ main ul li { padding: 0.12rem 0; }
   white-space: nowrap;   /* 이름이 좁은 화면에서 글자 단위로 끊기지 않도록 */
 }
 
-.affiliation { margin: 1.4rem 0 0; line-height: 1.55; }
+.affiliation { margin: 1.8rem 0 0; line-height: 1.55; }
 
 /* 기관 로고. 이름 바로 아래에 둔다.
    원본 로고의 배경이 흰색이라, 밝은 테마(--bg #ffffff)에서는 배경과 같아 경계가 보이지 않지만
