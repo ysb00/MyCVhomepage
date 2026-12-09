@@ -231,16 +231,23 @@ main ul li { padding: 0.12rem 0; }
   white-space: nowrap;   /* 이름이 좁은 화면에서 글자 단위로 끊기지 않도록 */
 }
 
-.affiliation { margin: 1.8rem 0 0; line-height: 1.55; }
+.affiliation { margin: 1.4rem 0 0; line-height: 1.55; }
 
-/* 기관 로고. 소속 텍스트보다 커지지 않도록 폭을 제한한다 */
+/* 기관 로고. 이름 바로 아래에 둔다.
+   원본 로고의 배경이 흰색이라, 밝은 테마(--bg #ffffff)에서는 배경과 같아 경계가 보이지 않지만
+   어두운 테마에서는 흰 판으로 떠 보인다. 여백과 둥근 모서리를 주어 의도된 카드로 읽히게 했다. */
 .org-logo {
   display: block;
-  width: 62%;
-  max-width: 170px;
+  width: 100%;
+  max-width: 230px;
   height: auto;
   margin: 1.1rem 0 0;
+  background: #ffffff;
+  padding: 0.45rem 0.55rem;
+  border-radius: 4px;
+  box-sizing: border-box;
 }
+
 
 /* 연락처 항목의 Email: / Tel: 라벨 */
 .contact-label {
@@ -276,6 +283,9 @@ main ul li { padding: 0.12rem 0; }
   padding: 0.18rem 0;
   line-height: 1.5;
 }
+
+/* 소속과 연락처 사이를 띄운다. .link-list 의 margin 0 보다 뒤에 두어야 적용된다 */
+.contact-list { margin-top: 1.8rem; }
 
 /* CV 내려받기 — 좌측 열에서 유일하게 버튼처럼 보이는 요소 */
 .cv-link {
