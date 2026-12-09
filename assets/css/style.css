@@ -231,7 +231,22 @@ main ul li { padding: 0.12rem 0; }
   white-space: nowrap;   /* 이름이 좁은 화면에서 글자 단위로 끊기지 않도록 */
 }
 
-.affiliation { margin: 0.5rem 0 0; line-height: 1.55; }
+.affiliation { margin: 1.8rem 0 0; line-height: 1.55; }
+
+/* 기관 로고. 소속 텍스트보다 커지지 않도록 폭을 제한한다 */
+.org-logo {
+  display: block;
+  width: 62%;
+  max-width: 170px;
+  height: auto;
+  margin: 1.1rem 0 0;
+}
+
+/* 연락처 항목의 Email: / Tel: 라벨 */
+.contact-label {
+  color: var(--text-muted);
+  margin-right: 0.15rem;
+}
 
 .tagline {
   margin: 0.6rem 0 0;

@@ -32,9 +32,9 @@
 
     <h1>Yunseon Byun<span class="name-en">변윤선</span></h1>
 
-    <!-- TODO(원고): assets/img/profile.jpg 를 올린 뒤, 아래 img 주석을 풀고 photo-placeholder div 를 삭제할 것 -->
-    <!-- <img class="profile-photo" src="assets/img/profile.jpg" alt="Yunseon Byun"> -->
-    <div class="profile-photo photo-placeholder">Photo<br>coming soon</div>
+    <!-- 프로필 사진은 두지 않기로 했다 (2026-12). 공개 저장소에 얼굴 이미지를 올리지 않는 선택이다.
+         다시 넣으려면 assets/img/profile.jpg 를 올리고 아래 한 줄의 주석을 풀면 된다.
+         <img class="profile-photo" src="assets/img/profile.jpg" alt="Yunseon Byun"> -->
 
     <p class="affiliation">
       Senior Researcher<br>
@@ -44,14 +44,18 @@
       Daejeon, Republic of Korea
     </p>
 
-    <p class="tagline">I develop AI methods for fault detection and diagnosis in manufacturing systems, with a focus on settings where labeled data is scarce.</p>
+    <!-- 기관 로고. assets/img/kimm-logo.png 를 올린 뒤 아래 img 주석을 풀 것.
+         파일이 없는 상태에서 주석을 풀면 깨진 이미지 아이콘이 보인다.
+         <img class="org-logo" src="assets/img/kimm-logo.png" alt="Korea Institute of Machinery &amp; Materials"> -->
 
-    <!-- 외부 프로필 링크. 외부 아이콘 라이브러리를 쓰지 않고 텍스트 링크로 둔다 (SPEC 1항 CDN 제약) -->
-    <p class="side-heading">Profiles</p>
-    <!-- TODO(원고): Google Scholar / ORCID / ResearchGate 주소가 준비되면 아래 li 를 다음 형태로 바꾸고 class="todo" 를 지울 것
-         <li><a href="https://scholar.google.com/citations?user=XXXX">Google Scholar</a></li> -->
-    <ul class="link-list">
-      <li><a href="mailto:yunseon@kimm.re.kr">yunseon@kimm.re.kr</a></li>
+    <!-- 연락처. 외부 아이콘 라이브러리를 쓰지 않고 텍스트로 둔다 (SPEC 1항 CDN 제약).
+         "Profiles" 제목을 없애고 항목마다 Email: / Tel: 라벨을 붙였다. CV 의 연락처 표기와 같은 형태다.
+         TODO(원고): Google Scholar / ORCID / ResearchGate 주소가 준비되면 아래 형태로 항목을 추가할 것
+         <li>Scholar: <a href="https://scholar.google.com/citations?user=XXXX">Google Scholar</a></li> -->
+    <ul class="link-list contact-list">
+      <li><span class="contact-label">Email:</span> <a href="mailto:yunseon@kimm.re.kr">yunseon@kimm.re.kr</a></li>
+      <li><span class="contact-label">Tel:</span> 042-868-7309</li>
+      <li><span class="contact-label">ORCID:</span> <a href="https://orcid.org/0009-0004-3331-5938">0009-0004-3331-5938</a></li>
       <!-- 주소가 준비될 때까지 노출하지 않는다 (2026-12). 생기면 위 TODO 형태로 바꾸고 주석을 풀 것.
       <li class="todo">Google Scholar — URL pending</li>
       <li class="todo">ORCID — URL pending</li>
